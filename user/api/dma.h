@@ -2,8 +2,6 @@
 #define __DMA_
 
 #include "stm32f4xx.h"
-#include "w25qxx.h"
-#include "font.h"
 
 #define BUFFSIZE 4096
 

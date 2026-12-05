@@ -5,7 +5,6 @@
 #include "stm32f4xx.h"
 #include "io_bit.h"
 #include "delay.h"
-#include "w25qxx.h"
 
 #define LCD_BLK PDout(4)
 #define LCD_DC PDout(3)

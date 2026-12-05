@@ -5,8 +5,6 @@
 #include "stm32f4xx.h"
 #include "stdio.h"
 #include "delay.h"
-#include "motor.h"
-#include "touch_ui.h"
 
 
 #define CTP_SCL_H (GPIOA->ODR |= (1 << 8))

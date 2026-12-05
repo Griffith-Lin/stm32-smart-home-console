@@ -4,7 +4,6 @@
 #include "stm32f4xx.h"
 #include "i2c.h"
 #include "stdio.h"
-#include "esp-12f.h"
 
 extern volatile float tem_data;
 extern volatile float hu_data;

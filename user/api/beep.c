@@ -1,4 +1,5 @@
 #include "beep.h"
+#include "delay.h"
 
 void beep_ini(void)
 {

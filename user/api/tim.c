@@ -1,4 +1,5 @@
 #include "tim.h"
+#include "wavplay.h"
 
 
 ///*

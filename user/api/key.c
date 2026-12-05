@@ -1,4 +1,6 @@
 #include "key.h"
+#include "tim.h"
+#include "wavplay.h"
 
 ////key1(pa0) key2(pb0) key3(pb1)
 //void key_ini(void)

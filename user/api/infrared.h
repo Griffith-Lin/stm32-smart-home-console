@@ -3,8 +3,6 @@
 
 #include "stm32f4xx.h"
 #include "stdio.h"
-#include "beep.h"
-#include "wavplay.h"
 
 extern volatile uint32_t infrared_buf;//接收数据的缓存区
 

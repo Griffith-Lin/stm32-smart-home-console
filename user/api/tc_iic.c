@@ -1,4 +1,5 @@
 #include "tc_iic.h"
+#include "delay.h"
 const u16 TPX[] = {0x03, 0x09}; // ´¥ÃþµØÖ·
 
 void CTP_GPIOInit(void)

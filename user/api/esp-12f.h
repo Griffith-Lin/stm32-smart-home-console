@@ -3,11 +3,6 @@
 
 #include "stm32f4xx.h"
 #include "stdio.h"
-#include "wavplay.h"
-#include "beep.h"
-#include "led.h"
-#include "sg90.h"
-#include "relay.h"
 
 #define OK 0
 #define OUT 1

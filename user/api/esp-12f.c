@@ -1,4 +1,7 @@
 #include "esp-12f.h"
+#include "wavplay.h"
+#include "relay.h"
+#include "ws2812e.h"
 
 volatile uint8_t esp_analysis_flag=0;
 volatile uint8_t usart2_flag=0;

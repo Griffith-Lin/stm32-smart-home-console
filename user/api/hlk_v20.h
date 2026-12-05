@@ -3,8 +3,6 @@
 
 #include "stm32f4xx.h"
 #include "stdio.h"
-#include "wavplay.h"
-#include "motor.h"
 
 extern volatile uint8_t hlk_getcommand_flag;
 

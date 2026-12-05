@@ -1,4 +1,6 @@
 #include "infrared.h"
+#include "beep.h"
+#include "wavplay.h"
 
 // 在STM32的时钟树（Clock Tree）中，APB1和APB2总线分频器之后，专门针对定时器挂载了一个硬件倍频器。
 // 当 APB 预分频系数 = 1 时（也就是APB没有对AHB分频时）：定时器时钟 = APB 总线时钟。

@@ -5,7 +5,6 @@
 #include "stdio.h"
 
 #include "i2c.h"
-#include "esp-12f.h"
 
 void mlx90614_i2c_send(uint8_t data);
 
